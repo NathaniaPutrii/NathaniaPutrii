@@ -45,6 +45,10 @@ Some features are too much for a theme to handle alone. For those I build Shopif
 
 ### Say hi
 
+<p align="center">
+  <img src="./bears.svg" width="360" alt="Two little bears, one waving hello and one bouncing with a heart"/>
+</p>
+
 Got a Shopify store that needs some care? I'd love to hear about it.
 
 <a href="https://github.com/NathaniaPutrii"><img src="https://img.shields.io/badge/Follow_me_on_GitHub-F472B6?style=for-the-badge&logo=github&logoColor=white" alt="Follow me on GitHub"/></a>
