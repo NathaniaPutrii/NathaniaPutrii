@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img" aria-label="A little Shopify store loading a product, then a cursor adds it to the cart">
+<style>
+  text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .sk, .real, .pop, .cur, .press, .badge, .h, .t1, .t2 { transform-box: fill-box; transform-origin: center; }
+  .sk    { animation: sk 8s infinite; }
+  .real  { animation: real 8s infinite; }
+  .pop   { animation: pop 8s infinite; }
+  .cur   { animation: cur 8s infinite; transform-origin: 0 0; }
+  .press { animation: press 8s infinite; }
+  .badge { animation: badge 8s infinite; }
+  .t1    { animation: t1 8s infinite; }
+  .t2    { animation: t2 8s infinite; }
+  .h     { animation: h 8s infinite; }
+  .h2 { animation-delay: .15s; } .h3 { animation-delay: .3s; }
+  .sp    { animation: tw 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .sp2 { animation-delay: .6s; } .sp3 { animation-delay: 1.2s; }
+
+  @keyframes sk    { 0%,100% {opacity:0} 5% {opacity:1} 12% {opacity:.4} 19%,26% {opacity:1} 30%,96% {opacity:0} }
+  @keyframes real  { 0%,28% {opacity:0; transform:translateY(6px)} 34%,92% {opacity:1; transform:translateY(0)} 97%,100% {opacity:0} }
+  @keyframes pop   { 0%,26% {opacity:0; transform:scale(.6)} 32% {opacity:1; transform:scale(1.08)} 36%,92% {opacity:1; transform:scale(1)} 97%,100% {opacity:0} }
+  @keyframes cur   { 0%,40% {opacity:0; transform:translate(720px,300px)} 44% {opacity:1} 56% {transform:translate(492px,238px)} 60% {transform:translate(492px,238px) scale(.85)} 64%,80% {opacity:1; transform:translate(492px,238px) scale(1)} 86%,100% {opacity:0; transform:translate(492px,238px)} }
+  @keyframes press { 0%,58%,64%,100% {transform:scale(1)} 60% {transform:scale(.94)} }
+  @keyframes badge { 0%,60% {transform:scale(0)} 65% {transform:scale(1.35)} 69%,92% {transform:scale(1)} 97%,100% {transform:scale(0)} }
+  @keyframes t1    { 0%,60% {opacity:1} 62%,92% {opacity:0} 96%,100% {opacity:1} }
+  @keyframes t2    { 0%,60% {opacity:0} 62%,92% {opacity:1} 96%,100% {opacity:0} }
+  @keyframes h     { 0%,60% {opacity:0; transform:translateY(0) scale(.6)} 64% {opacity:1} 84%,100% {opacity:0; transform:translateY(-70px) scale(1.1)} }
+  @keyframes tw    { 0%,100% {opacity:.2; transform:scale(.6) rotate(0)} 50% {opacity:1; transform:scale(1) rotate(45deg)} }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; }
+    .sk, .cur, .h, .t2 { display: none; }
+  }
+</style>
+<defs>
+  <path id="heart" d="M0,4 C-2,-1 -9,0 -8,5 C-7,9 -2,11 0,14 C2,11 7,9 8,5 C9,0 2,-1 0,4Z"/>
+  <path id="spark" d="M0,-8 L2,-2 L8,0 L2,2 L0,8 L-2,2 L-8,0 L-2,-2Z"/>
+</defs>
+
+<!-- browser window -->
+<rect x="10" y="10" width="800" height="280" rx="18" fill="#fff" stroke="#F8A5D1" stroke-width="2"/>
+<line x1="10" y1="52" x2="810" y2="52" stroke="#FCE7F3" stroke-width="2"/>
+<circle cx="36" cy="31" r="6" fill="#F9A8D4"/><circle cx="56" cy="31" r="6" fill="#E9A6F5"/><circle cx="76" cy="31" r="6" fill="#D7B4F3"/>
+<rect x="260" y="19" width="300" height="24" rx="12" fill="#FFF0F7"/>
+<text x="410" y="35.5" font-size="12" fill="#DB2777" text-anchor="middle">nathania.myshopify.com</text>
+
+<!-- cart icon + badge -->
+<path d="M760,26 h20 l-2,16 h-16 z M764,26 c0,-8 12,-8 12,0" fill="none" stroke="#F472B6" stroke-width="2.2" stroke-linejoin="round"/>
+<g class="badge"><circle cx="783" cy="23" r="7" fill="#EC4899"/><text x="783" y="26.5" font-size="10" font-weight="700" fill="#fff" text-anchor="middle">1</text></g>
+
+<!-- product image -->
+<rect x="60" y="76" width="240" height="190" rx="16" fill="#FFF0F7"/>
+<g class="pop">
+  <path d="M152,124 C152,92 208,92 208,124" fill="none" stroke="#F472B6" stroke-width="6" stroke-linecap="round"/>
+  <rect x="120" y="120" width="120" height="118" rx="14" fill="#F8A5D1"/>
+  <use href="#heart" transform="translate(180,160) scale(2)" fill="#fff"/>
+</g>
+<g transform="translate(96,108)"><use class="sp" href="#spark" fill="#F472B6"/></g>
+<g transform="translate(268,128)"><use class="sp sp2" href="#spark" fill="#D7B4F3"/></g>
+<g transform="translate(262,236)"><use class="sp sp3" href="#spark" fill="#F9A8D4"/></g>
+
+<!-- skeleton -->
+<g class="sk" fill="#FCE7F3">
+  <rect x="340" y="94" width="220" height="20" rx="6"/>
+  <rect x="340" y="130" width="80" height="16" rx="6"/>
+  <rect x="340" y="164" width="300" height="12" rx="6"/>
+  <rect x="340" y="182" width="240" height="12" rx="6"/>
+  <rect x="340" y="212" width="180" height="44" rx="22"/>
+</g>
+
+<!-- real content -->
+<g class="real">
+  <text x="340" y="112" font-size="24" font-weight="700" fill="#831843">Rosé Tote Bag</text>
+  <text x="340" y="145" font-size="18" font-weight="600" fill="#DB2777">$48.00</text>
+  <text x="340" y="175" font-size="13" fill="#9D6B85">Soft canvas, roomy inside,</text>
+  <text x="340" y="193" font-size="13" fill="#9D6B85">made for slow weekends.</text>
+  <g class="press">
+    <rect x="340" y="212" width="180" height="44" rx="22" fill="#EC4899"/>
+    <text class="t1" x="430" y="239" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">Add to cart</text>
+    <text class="t2" x="430" y="239" font-size="15" font-weight="600" fill="#fff" text-anchor="middle">Added to cart</text>
+  </g>
+</g>
+
+<!-- floating hearts -->
+<g transform="translate(400,200)"><use class="h"    href="#heart" fill="#F472B6"/></g>
+<g transform="translate(432,196)"><use class="h h2" href="#heart" fill="#D7B4F3"/></g>
+<g transform="translate(462,202)"><use class="h h3" href="#heart" fill="#F9A8D4"/></g>
+
+<!-- cursor -->
+<path class="cur" d="M0,0 L0,22 L6,16 L10,26 L14,24 L10,14 L18,14Z" fill="#831843" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+</svg>
