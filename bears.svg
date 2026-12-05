@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" role="img" aria-label="Two little bears, one waving hello and one bouncing with a heart">
+<defs>
+  <path id="heart" d="M0,4 C-2,-1 -9,0 -8,5 C-7,9 -2,11 0,14 C2,11 7,9 8,5 C9,0 2,-1 0,4Z"/>
+  <!-- face shared by both bears, drawn around head center (0,0) -->
+  <g id="face">
+    <ellipse cx="-12" cy="-4" rx="3.2" ry="3.6" fill="#4A2C2A">
+      <animate attributeName="ry" values="3.6;3.6;0.4;3.6;3.6" keyTimes="0;0.9;0.94;0.98;1" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="12" cy="-4" rx="3.2" ry="3.6" fill="#4A2C2A">
+      <animate attributeName="ry" values="3.6;3.6;0.4;3.6;3.6" keyTimes="0;0.9;0.94;0.98;1" dur="4s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="0" cy="9" rx="12" ry="9" fill="#FFF4EA"/>
+    <ellipse cx="0" cy="5.5" rx="4" ry="3" fill="#4A2C2A"/>
+    <path d="M-4,11 Q0,15 4,11" fill="none" stroke="#4A2C2A" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="-20" cy="7" rx="5" ry="3" fill="#F9A8D4" opacity=".8"/>
+    <ellipse cx="20" cy="7" rx="5" ry="3" fill="#F9A8D4" opacity=".8"/>
+  </g>
+</defs>
+
+<!-- ground shadows -->
+<ellipse cx="130" cy="152" rx="40" ry="6" fill="#FCE7F3"/>
+<ellipse cx="270" cy="152" rx="40" ry="6" fill="#FCE7F3"/>
+
+<!-- brown bear, waving -->
+<g transform="translate(130,52)">
+  <circle cx="-26" cy="-26" r="12" fill="#C8946A"/><circle cx="-26" cy="-26" r="6" fill="#F3C1C9"/>
+  <circle cx="26" cy="-26" r="12" fill="#C8946A"/><circle cx="26" cy="-26" r="6" fill="#F3C1C9"/>
+  <ellipse cx="0" cy="62" rx="32" ry="30" fill="#C8946A"/>
+  <ellipse cx="0" cy="66" rx="18" ry="18" fill="#E7BE98"/>
+  <ellipse cx="-16" cy="92" rx="12" ry="7" fill="#B07D55"/>
+  <ellipse cx="16" cy="92" rx="12" ry="7" fill="#B07D55"/>
+  <ellipse cx="-32" cy="60" rx="9" ry="15" fill="#B07D55" transform="rotate(20 -32 60)"/>
+  <g>
+    <ellipse cx="36" cy="26" rx="9" ry="20" fill="#B07D55" transform="rotate(33 36 26)"/>
+    <animateTransform attributeName="transform" type="rotate" values="-12 26 44;14 26 44;-12 26 44" dur="1s" repeatCount="indefinite"/>
+  </g>
+  <circle cx="0" cy="0" r="34" fill="#C8946A"/>
+  <use href="#face"/>
+</g>
+
+<!-- cream bear with a bow, bouncing with a heart -->
+<g transform="translate(270,52)">
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" keyTimes="0;0.5;1" dur="0.9s" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1" repeatCount="indefinite"/>
+    <circle cx="-26" cy="-26" r="12" fill="#F4E6D8"/><circle cx="-26" cy="-26" r="6" fill="#F3C1C9"/>
+    <circle cx="26" cy="-26" r="12" fill="#F4E6D8"/><circle cx="26" cy="-26" r="6" fill="#F3C1C9"/>
+    <ellipse cx="0" cy="62" rx="32" ry="30" fill="#F4E6D8"/>
+    <ellipse cx="0" cy="66" rx="18" ry="18" fill="#FFF8F1"/>
+    <ellipse cx="-16" cy="92" rx="12" ry="7" fill="#E6D3C0"/>
+    <ellipse cx="16" cy="92" rx="12" ry="7" fill="#E6D3C0"/>
+    <circle cx="0" cy="0" r="34" fill="#F4E6D8"/>
+    <use href="#face"/>
+    <!-- bow -->
+    <g transform="translate(18,-30)">
+      <path d="M0,0 L-12,-8 L-12,8 Z M0,0 L12,-8 L12,8 Z" fill="#EC4899" stroke="#EC4899" stroke-width="3" stroke-linejoin="round"/>
+      <circle r="4" fill="#F472B6"/>
+    </g>
+    <!-- arms hugging a heart -->
+    <use href="#heart" transform="translate(0,48) scale(2)" fill="#F472B6">
+    </use>
+    <ellipse cx="-22" cy="62" rx="9" ry="14" fill="#E6D3C0" transform="rotate(-40 -22 62)"/>
+    <ellipse cx="22" cy="62" rx="9" ry="14" fill="#E6D3C0" transform="rotate(40 22 62)"/>
+  </g>
+</g>
+
+<!-- hearts floating up between them -->
+<g transform="translate(200,110)">
+  <use href="#heart" fill="#F472B6">
+    <animateTransform attributeName="transform" type="translate" values="0 0;-6 -70" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="2.4s" repeatCount="indefinite"/>
+  </use>
+  <use href="#heart" fill="#D7B4F3" opacity="0">
+    <animateTransform attributeName="transform" type="translate" values="10 0;16 -70" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+  </use>
+  <use href="#heart" fill="#F9A8D4" opacity="0">
+    <animateTransform attributeName="transform" type="translate" values="-10 0;-14 -70" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
+  </use>
+</g>
+</svg>
