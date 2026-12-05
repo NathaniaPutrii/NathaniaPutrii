@@ -43,6 +43,16 @@ Some features are too much for a theme to handle alone. For those I build Shopif
   <img src="https://img.shields.io/badge/Git-F0ABFC?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
+### Lately on GitHub
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=NathaniaPutrii&background=FFF7FB&border=F8A5D1&border_radius=16&stroke=F9A8D4&ring=F472B6&fire=EC4899&currStreakNum=831843&sideNums=DB2777&currStreakLabel=DB2777&sideLabels=9D6B85&dates=C084A8&hide_border=true" width="495" alt="Contribution streak"/>
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/F472B6/NathaniaPutrii" width="100%" alt="Contribution heatmap"/>
+</p>
+
 ### Say hi
 
 <p align="center">
